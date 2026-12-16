@@ -5,10 +5,7 @@ export interface SharePayload {
 }
 
 export type ShareOutcome =
-  | { status: "shared" }
-  | { status: "copied" }
-  | { status: "cancelled" }
-  | { status: "unavailable" };
+  { status: "shared" } | { status: "copied" } | { status: "cancelled" } | { status: "unavailable" };
 
 /**
  * Tries the native Web Share API first (best mobile UX), falls back to
